@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f8dce8">
+<title>SALMA LOVER | Fashion Store</title>
+<style>
+:root{--pink:#e85d91;--deep:#9f315d;--pale:#fff2f7;--ink:#30232a;--muted:#796b72;--line:#f0dce5}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Noto Sans Bengali",sans-serif;color:var(--ink);background:#fff}
+header{background:linear-gradient(120deg,#fff1f6,#f9d9e7);padding:18px 5%;position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line)}
+.nav{max-width:1150px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{font-weight:900;letter-spacing:2px;color:var(--deep);font-size:22px}.nav a{color:var(--deep);text-decoration:none;font-weight:700}
+.hero{background:linear-gradient(120deg,rgba(48,20,35,.68),rgba(114,38,72,.22)),url('https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1800&q=85') center/cover;min-height:390px;display:flex;align-items:center;color:white;padding:55px 7%}
+.hero-inner{max-width:1100px;width:100%;margin:auto}.hero h1{font-size:clamp(36px,6vw,64px);line-height:1.08;margin:0 0 14px}.hero p{font-size:18px;max-width:540px}.btn{display:inline-block;background:var(--pink);color:white;border:0;border-radius:30px;padding:12px 22px;text-decoration:none;font-weight:800;cursor:pointer}
+main{max-width:1150px;margin:auto;padding:38px 5%}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap;margin-bottom:22px}.section-head h2{margin:0;color:var(--deep);font-size:28px}.section-head p{margin:5px 0 0;color:var(--muted)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:20px}.product{border:1px solid var(--line);border-radius:18px;overflow:hidden;background:white;box-shadow:0 5px 18px #6e24400d}.product img{width:100%;height:245px;object-fit:cover;background:var(--pale);display:block}.details{padding:14px}.details h3{margin:0 0 5px;font-size:17px}.price{font-weight:900;color:var(--deep);margin:8px 0 12px}.details a{display:block;text-align:center}
+.panel{background:var(--pale);border:1px solid var(--line);padding:22px;border-radius:18px;margin-top:42px}.panel h2{margin-top:0;color:var(--deep)}label{display:block;font-weight:700;font-size:14px;margin:10px 0 5px}input,textarea{width:100%;padding:12px;border:1px solid #e5cbd7;border-radius:10px;font:inherit;background:white}textarea{min-height:75px}form .btn{margin-top:14px}.hint{font-size:13px;color:var(--muted);line-height:1.6}.remove{border:0;background:#fff0f4;color:#9f315d;padding:7px 10px;border-radius:8px;cursor:pointer;margin-top:8px}
+footer{text-align:center;padding:28px 15px;background:#fff2f7;color:var(--muted);margin-top:40px}.wa-float{position:fixed;right:18px;bottom:18px;background:#168c52;color:white;text-decoration:none;padding:13px 18px;border-radius:28px;font-weight:800;box-shadow:0 5px 18px #0002;z-index:6}
+@media(max-width:600px){.hero{min-height:330px}.nav{align-items:flex-start;flex-direction:column}.product img{height:220px}}
+</style>
+</head>
+<body>
+<header><div class="nav"><div class="logo">SALMA LOVER</div><a href="#products">পণ্য দেখুন</a><a href="#contact">যোগাযোগ</a></div></header>
+<section class="hero"><div class="hero-inner"><h1>Style that<br>speaks for you.</h1><p>আপনার পছন্দের ফ্যাশন ও লাইফস্টাইল পণ্য—সহজে দেখুন, পছন্দ করুন এবং WhatsApp-এ অর্ডার করুন।</p><a class="btn" href="#products">Shop Now</a></div></section>
+<main>
+<section id="products"><div class="section-head"><div><h2>আমাদের কালেকশন</h2><p>নতুন পণ্য ও পছন্দের ডিজাইন</p></div></div><div class="grid" id="productGrid"></div></section>
+<section class="panel" id="admin"><h2>নতুন পণ্য যোগ করুন</h2><p class="hint">পণ্যের নাম, দাম ও ছবির ওয়েব ঠিকানা দিন। এই ডেমোতে যোগ করা পণ্য এই ব্রাউজারেই সংরক্ষিত হবে।</p>
+<form id="productForm"><label for="name">পণ্যের নাম</label><input id="name" required placeholder="যেমন: Elegant Dress"><label for="price">দাম (SAR)</label><input id="price" type="number" min="0" required placeholder="যেমন: 75"><label for="photo">ছবির URL</label><input id="photo" type="url" placeholder="https://..."><label for="desc">সংক্ষিপ্ত বিবরণ (ঐচ্ছিক)</label><textarea id="desc" placeholder="পণ্যের বিবরণ"></textarea><button class="btn" type="submit">পণ্য যোগ করুন</button></form>
+<p class="hint">মনে রাখবেন: এখানে পণ্য যোগ করলে তা শুধু এই ডিভাইস/ব্রাউজারে দেখা যাবে। সবার জন্য অনলাইনে আপডেট করতে হলে ওয়েবসাইটে ডেটাবেস/অ্যাডমিন সিস্টেম যুক্ত করতে হবে।</p></section>
+<section class="panel" id="contact"><h2>অর্ডার ও যোগাযোগ</h2><p>পণ্য অর্ডার করতে WhatsApp-এ মেসেজ করুন।</p><a class="btn" href="https://wa.me/966573722162" target="_blank" rel="noopener">WhatsApp-এ যোগাযোগ করুন</a></section>
+</main>
+<footer>© <span id="year"></span> SALMA LOVER · All rights reserved</footer>
+<a class="wa-float" href="https://wa.me/966573722162" target="_blank" rel="noopener">WhatsApp Order</a>
+<script>
+const defaults=[
+ {id:1,name:"Elegant Everyday Look",price:85,desc:"স্টাইলিশ ও আরামদায়ক ফ্যাশন",photo:"https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=800&q=80"},
+ {id:2,name:"Modern Fashion Outfit",price:110,desc:"নতুন কালেকশনের পছন্দের ডিজাইন",photo:"https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=800&q=80"},
+ {id:3,name:"Classic Style",price:95,desc:"প্রতিদিনের জন্য সুন্দর লুক",photo:"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80"}
+];
+let products;
+try{products=JSON.parse(localStorage.getItem("salmaLoverProducts"))||defaults}catch(e){products=defaults}
+function save(){try{localStorage.setItem("salmaLoverProducts",JSON.stringify(products))}catch(e){}}
+function render(){const grid=document.getElementById("productGrid");grid.innerHTML="";products.forEach(p=>{const card=document.createElement("article");card.className="product";const img=document.createElement("img");img.src=p.photo||"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80";img.alt=p.name;img.onerror=()=>{img.src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=80"};const d=document.createElement("div");d.className="details";const h=document.createElement("h3");h.textContent=p.name;const desc=document.createElement("div");desc.className="hint";desc.textContent=p.desc||"";const price=document.createElement("div");price.className="price";price.textContent="SAR "+p.price;const a=document.createElement("a");a.className="btn";a.href="https://wa.me/966573722162?text="+encodeURIComponent("আমি "+p.name+" অর্ডার করতে চাই। দাম: SAR "+p.price);a.target="_blank";a.rel="noopener";a.textContent="WhatsApp-এ অর্ডার";d.append(h,desc,price,a);if(p.custom){const rm=document.createElement("button");rm.className="remove";rm.textContent="এই পণ্য মুছুন";rm.onclick=()=>{products=products.filter(x=>x.id!==p.id);save();render()};d.append(rm)}card.append(img,d);grid.append(card)})}
+document.getElementById("productForm").addEventListener("submit",e=>{e.preventDefault();products.unshift({id:Date.now(),name:document.getElementById("name").value.trim(),price:Number(document.getElementById("price").value),photo:document.getElementById("photo").value.trim(),desc:document.getElementById("desc").value.trim(),custom:true});save();render();e.target.reset();document.getElementById("products").scrollIntoView({behavior:"smooth"})});
+document.getElementById("year").textContent=new Date().getFullYear();render();
+</script>
+</body></html>
